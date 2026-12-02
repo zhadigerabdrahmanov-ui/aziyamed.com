@@ -7418,34 +7418,28 @@ function ageLabel(months) {
 
 function buildVaccPlan2026(patients, planYear) {
   var RU_M = ['Январь','Февраль','Март','Апрель','Май','Июнь','Июль','Август','Сентябрь','Октябрь','Ноябрь','Декабрь'];
+  // ЖШС "Азия мед-МО" 2027 ж. екпе жоспары кестесіне сәйкес (№612 қаулы)
   var VS = [
-    { label: 'Туберкулез (БЦЖ)',  newborn: true },
-    { label: 'Гепатит В (1)',      newborn: true },
-    { label: 'Гепатит В (2)',      ageMonths: 2  },
-    { label: 'Гепатит В (3)',      ageMonths: 4  },
-    { label: 'Полиомиелит (1)',    ageMonths: 2  },
-    { label: 'Полиомиелит (2)',    ageMonths: 3  },
-    { label: 'Полиомиелит (3)',    ageMonths: 4  },
-    { label: 'Полиомиелит (р/в1)',  ageMonths: 12 },
-    { label: 'Полиомиелит (р/в2)',  ageMonths: 18 },
-    { label: 'КДС (1)',            ageMonths: 2  },
-    { label: 'КДС (2)',            ageMonths: 3  },
-    { label: 'КДС (3)',            ageMonths: 4  },
-    { label: 'КДС (р/в)',          ageMonths: 18 },
-    { label: 'КДС (6 жас)',        ageMonths: 72 },
-    { label: 'Hib (1)',            ageMonths: 2  },
-    { label: 'Hib (2)',            ageMonths: 3  },
-    { label: 'Hib (3)',            ageMonths: 4  },
-    { label: 'Hib (р/в)',          ageMonths: 18 },
-    { label: 'Пневмококк (1)',     ageMonths: 2  },
-    { label: 'Пневмококк (2)',     ageMonths: 4  },
-    { label: 'Пневмококк (3)',     ageMonths: 12 },
-    { label: 'Гепатит А (1)',      ageMonths: 24 },
-    { label: 'Гепатит А (2)',      ageMonths: 30 },
-    { label: 'ҚҚП (1)',            ageMonths: 12 },
-    { label: 'ҚҚП (2)',            ageMonths: 72 },
-    { label: 'АПВ (1)',            ageMonths: 132, girlsOnly: true },
-    { label: 'АПВ (2)',            ageMonths: 138, girlsOnly: true },
+    // Жаңа туған (1–4 күн)
+    { label: 'БЦЖ (туберкулез, жаңа туған)',        newborn: true },
+    { label: 'Вирусты гепатит В (жаңа туған)',      newborn: true },
+    // Айлық межелер
+    { label: 'АКбДС+ВГВ+ИПВ+Нib (ГЕКСА) — 2 ай',    ageMonths: 2  },
+    { label: 'Пневмококкты вакцина — 2 ай',          ageMonths: 2  },
+    { label: 'АКбДС+ИПВ+Нib (ПЕНТА) — 3 ай',        ageMonths: 3  },
+    { label: 'АКбДС+ВГВ+ИПВ+Нib (ГЕКСА) — 4 ай',    ageMonths: 4  },
+    { label: 'Пневмококкты вакцина — 4 ай',          ageMonths: 4  },
+    { label: 'ОПВ (полиомиелит) — 12 ай',            ageMonths: 12 },
+    { label: 'Пневмококкты вакцина — 12 ай',         ageMonths: 12 },
+    { label: 'ККП (қызылша, қызамық, паротит) — 1 жас', ageMonths: 12 },
+    { label: 'АКбДС+ИПВ+Нib (ПЕНТА) — 18 ай',       ageMonths: 18 },
+    { label: 'Гепатит А — 2 жас',                    ageMonths: 24 },
+    { label: 'Гепатит А — 2,5 жас',                  ageMonths: 30 },
+    { label: 'ККП (қызылша, қызамық, паротит) — 6 жас', ageMonths: 72 },
+    { label: 'АКбДС (АДАСЕЛЬ) — 6 жас',              ageMonths: 72 },
+    // Жасқа негізделген (туған жыл бойынша)
+    { label: 'ВПЧ (АПВ) — 11 жас (қыздар)',         ageMonths: 132, girlsOnly: true },
+    { label: 'ВПЧ (АПВ) — 11,5 жас (қыздар)',       ageMonths: 138, girlsOnly: true },
     { label: 'АДС-М',              tdBooster: true }
   ];
   var TD_AGES = [16,26,36,46,56];
